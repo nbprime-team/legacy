@@ -1,0 +1,10 @@
+name=Oxford Dictionary EN-CN for HP Prime
+format=oxf1
+version=1.0.0
+built=2026-09-06
+compact_words=100000
+full_words=3002
+full_example_rows=14430
+words_with_wn_examples=2614
+total_bytes=7519225
+sources=ECDICT(skywind3000); WordNet3.1(Princeton); curated
